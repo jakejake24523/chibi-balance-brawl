@@ -1,0 +1,41 @@
+CHIBI BALANCE BRAWL - COMPLETE ENHANCED ASSET PACKAGE
+
+This ZIP contains the whole supplied game asset folder, updated scripts, 96 character frames, new arena art, and scene creation/upgrade tools. It is an asset package to import into your existing Unity project, not a Windows executable or a standalone Unity Hub project.
+
+INSTALL INTO YOUR EXISTING GAME
+1. Stop Play mode and back up your Unity project.
+2. Extract this ZIP.
+3. Copy its Assets/ChibiBalanceGame folder into your project's Assets folder. Merge folders and replace matching files. Keep your existing .meta files and scene files; do not delete your old folder first.
+4. Let Unity finish importing and compiling.
+5. Open your existing arena scene.
+6. Choose Tools > Chibi Balance Game > Apply Complete Desktop Enhancement (Current Scene).
+7. Choose 1920 x 1080 (16:9) in the Game view and press Play.
+
+If you do not have an arena scene, use Tools > Chibi Balance Game > Create or Rebuild Arena. This creates a fresh scene at Assets/ChibiBalanceGame/Scenes/ChibiBalanceArena.unity; rebuilding replaces that generated scene, so use the Current Scene command for an existing customized game.
+
+WHAT CHANGED
+- Blue: 8 Punch PNGs and 8 Water Skill casting PNGs.
+- Red: 8 Punch PNGs and 8 Fire Skill casting PNGs.
+- All 32 new frames are separate transparent 384x352 PNGs; head centers and foot baselines aligned.
+- Existing Idle/Walk/Jump/Hurt frames retained: 96 character frames total.
+- Attacks play through anticipation, release and recovery. Punch damage releases after 0.165s; skill projectile after 0.30s. Taking damage interrupts an attack.
+- Detailed moonlit landscape, engraved blue/red beam, and matching fulcrum ball.
+- Beam width 10.8 -> 12.96 world units (+20%).
+- Character graphics scale 0.69 -> 0.55 (about 20% smaller), with matching smaller colliders and ground checks.
+- Beam center Y=-1, ball Y=-2.62, player spawn Y=0.05; reset positions and hinge anchor also updated.
+- Desktop HUD with two HP/combo/skill panels, central scoreboard and separate keyboard guides.
+- Desktop player defaults: 1920x1080, fullscreen window, resizable window.
+- Background fills different desktop aspect ratios without stretching.
+
+CONTROLS
+Blue: A/D move, W double jump, F punch, G water skill.
+Red: Left/Right move, Up double jump, Right Shift punch, P fire skill.
+R restart; Y/N answer the replay prompt.
+
+NOTES
+Sprites are played by SpriteFramePlayer, so no Animator clips need to be built manually.
+Skill particles and projectiles are rendered separately from character sprites so they cannot crop neighboring frames.
+The upgrade deliberately updates arena layout, fighter sizes, HUD and desktop display defaults; other gameplay values remain editable in the Inspector.
+Apply the desktop enhancement last if using older repair menus.
+See Previews for the new frame contact sheets.
+Validation: PNGs and references inspected; scripts checked against locally installed Unity assemblies. An interactive Unity Play Mode run still needs checking in your project.

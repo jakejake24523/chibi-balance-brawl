@@ -1,0 +1,1 @@
+Compile check: all runtime and editor C# scripts compiled against Unity 6000.6 assemblies with zero errors. Three expected warnings refer to controller fields assigned through Unity serialization. Interactive Play Mode testing was not completed in this environment.

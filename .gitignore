@@ -1,0 +1,21 @@
+# Playable Windows build: shared as a .zip on GitHub Releases, not in the repo.
+ChibiBalanceBrawl/
+*.zip
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# Unity folders that Unity regenerates.
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+.vs/
+.vscode/
+
+Thumbs.db
+.DS_Store
